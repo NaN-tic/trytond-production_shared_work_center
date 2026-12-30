@@ -1,0 +1,27 @@
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "field:production.work.center,shared_parents:"
+msgid "Shared with Work Centers"
+msgstr "Compartit amb centres de treball"
+
+msgctxt "field:production.work.center-shared.parent,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:production.work.center-shared.parent,parent:"
+msgid "Shared with Work Center"
+msgstr "Compartit amb el centre de treball"
+
+msgctxt "field:production.work.center-shared.parent,warehouse:"
+msgid "Warehouse"
+msgstr "Magatzem"
+
+msgctxt "field:production.work.center-shared.parent,work_center:"
+msgid "Work Center"
+msgstr "Centre de treball"
+
+msgctxt "model:production.work.center-shared.parent,string:"
+msgid "Production Work Center - Shared Parent"
+msgstr "Centre de treball - Centre superior compartit"
